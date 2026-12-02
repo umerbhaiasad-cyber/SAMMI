@@ -1,0 +1,22 @@
+.env
+.venv/
+__pycache__/
+# Umer's private notes (never share or commit)
+sammi_memory*.json
+.sammi_memory_*.tmp
+# Remediation 2026-11-14: all of SAMMI's personal/state files and their temp/backup copies
+sammi_*.json
+.sammi_*.tmp
+about_umer.txt
+profile_summary.txt
+# M10 2026-11-21: the background runtime's diagnostics log (lifecycle events only) and its rotated copies
+sammi_runtime.log*
+# 2026-11-26: Umer's own Google OAuth client for Gmail (the sign-in itself is in Windows Credential Manager)
+gmail_client_secret.json
+client_secret*.json
+
+# test output logs and local Claude settings
+log2.txt
+run2.txt
+app_final.txt
+.claude/settings.local.json

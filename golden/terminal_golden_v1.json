@@ -1,0 +1,3632 @@
+{
+ "version": 1,
+ "sessions": {
+  "chat": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "hello there"
+    ],
+    [
+     "brain",
+     "hello there"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "voice_list": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice list"
+    ],
+    [
+     "out",
+     "  1. Sonia (British)  <-- now\n  2. Aria (American)\n  3. Jenny (American)\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "voice_switch": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice 2"
+    ],
+    [
+     "out",
+     "SAMMI: Hi, this is my new voice: Aria (American).\n\n"
+    ],
+    [
+     "speak",
+     "Hi, this is my new voice: Aria (American)."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice list"
+    ],
+    [
+     "out",
+     "  1. Sonia (British)\n  2. Aria (American)  <-- now\n  3. Jenny (American)\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice 1"
+    ],
+    [
+     "out",
+     "SAMMI: Hi, this is my new voice: Sonia (British).\n\n"
+    ],
+    [
+     "speak",
+     "Hi, this is my new voice: Sonia (British)."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "voice_toggle": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice"
+    ],
+    [
+     "out",
+     "SAMMI: voice off.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "hello"
+    ],
+    [
+     "brain",
+     "hello"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice"
+    ],
+    [
+     "out",
+     "SAMMI: voice on.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "voice_help": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice 9"
+    ],
+    [
+     "out",
+     "SAMMI: use /voice, /voice list, or /voice 1-3.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/voice abc"
+    ],
+    [
+     "out",
+     "SAMMI: use /voice, /voice list, or /voice 1-3.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "memory_basic": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember buy milk"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/memories"
+    ],
+    [
+     "out",
+     "SAMMI: I remember 1 thing(s):\n  1. buy milk   (2026-01-01)\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/forget 1"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I forgot that note.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I forgot that note."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/memories"
+    ],
+    [
+     "out",
+     "SAMMI: I have nothing saved yet. Use /remember to save something.\n\n"
+    ],
+    [
+     "speak",
+     "I have nothing saved yet. Use /remember to save something."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "memory_forget_all": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember a"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember b"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/forget all"
+    ],
+    [
+     "prompt",
+     "SAMMI: Forget all 2 notes? (yes/no): "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I kept everything.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I kept everything."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/forget all"
+    ],
+    [
+     "prompt",
+     "SAMMI: Forget all 2 notes? (yes/no): "
+    ],
+    [
+     "answer",
+     "yes"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I forgot everything.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I forgot everything."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/memories"
+    ],
+    [
+     "out",
+     "SAMMI: I have nothing saved yet. Use /remember to save something.\n\n"
+    ],
+    [
+     "speak",
+     "I have nothing saved yet. Use /remember to save something."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "memory_sensitive": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember my pin is 4455"
+    ],
+    [
+     "prompt",
+     "SAMMI: That looks private (password, number or secret). Notes stay on this laptop unless you turn on /privacy memory relevant; then matching notes can go to Gemini (Google). Save it anyway? (yes/no): "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I did not save it.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I did not save it."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember my otp 123456"
+    ],
+    [
+     "prompt",
+     "SAMMI: That looks private (password, number or secret). Notes stay on this laptop unless you turn on /privacy memory relevant; then matching notes can go to Gemini (Google). Save it anyway? (yes/no): "
+    ],
+    [
+     "answer",
+     "yes"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "memory_forget_words": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember garden plan"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/forget garden"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I forgot that note.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I forgot that note."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/forget nothing"
+    ],
+    [
+     "out",
+     "SAMMI: I have nothing saved.\n\n"
+    ],
+    [
+     "speak",
+     "I have nothing saved."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "privacy_status": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy"
+    ],
+    [
+     "out",
+     "What can leave this laptop (shown on screen only):\n  Gemini (Google), ONLY for ordinary chat that no local command handles:\n    - SAMMI's instructions (no personal facts) and your message\n    - profile summary (profile_summary.txt): off\n    - saved notes: off (relevant = at most 3 matching notes, chosen on this laptop)\n    - earlier messages of this session: at most the last 6 exchange(s)\n  /mic recordings never leave this laptop: they are turned into text locally (Vosk); only ordinary chat TEXT goes on.\n  Gemini also gets, only with SAMMI_SPEECH=ur, the text SAMMI speaks.\n  Microsoft's online voice service gets: the text SAMMI speaks aloud (English voice, when voice is on).\n  Never sent: about_umer.txt, the action log, permissions, settings, file names and paths from file commands.\n  Change: /privacy profile on|off, /privacy memory relevant|off, /privacy history 0-20, /privacy preview <message>.\nSAMMI: Your privacy settings are on screen.\n\n"
+    ],
+    [
+     "speak",
+     "Your privacy settings are on screen."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "privacy_memory": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy memory relevant"
+    ],
+    [
+     "prompt",
+     "SAMMI: This sends up to 3 saved notes that match your message (chosen on this laptop) with chat messages to Gemini (Google). Type YES to confirm: "
+    ],
+    [
+     "answer",
+     "YES"
+    ],
+    [
+     "out",
+     "SAMMI: Memory context is on for matching notes only.\n\n"
+    ],
+    [
+     "speak",
+     "Memory context is on for matching notes only."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy"
+    ],
+    [
+     "out",
+     "What can leave this laptop (shown on screen only):\n  Gemini (Google), ONLY for ordinary chat that no local command handles:\n    - SAMMI's instructions (no personal facts) and your message\n    - profile summary (profile_summary.txt): off\n    - saved notes: relevant (relevant = at most 3 matching notes, chosen on this laptop)\n    - earlier messages of this session: at most the last 6 exchange(s)\n  /mic recordings never leave this laptop: they are turned into text locally (Vosk); only ordinary chat TEXT goes on.\n  Gemini also gets, only with SAMMI_SPEECH=ur, the text SAMMI speaks.\n  Microsoft's online voice service gets: the text SAMMI speaks aloud (English voice, when voice is on).\n  Never sent: about_umer.txt, the action log, permissions, settings, file names and paths from file commands.\n  Change: /privacy profile on|off, /privacy memory relevant|off, /privacy history 0-20, /privacy preview <message>.\nSAMMI: Your privacy settings are on screen.\n\n"
+    ],
+    [
+     "speak",
+     "Your privacy settings are on screen."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy memory off"
+    ],
+    [
+     "out",
+     "SAMMI: Memory context is off. No saved notes are sent.\n\n"
+    ],
+    [
+     "speak",
+     "Memory context is off. No saved notes are sent."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "privacy:memory",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "privacy:memory",
+     "PERMISSION",
+     "SUCCESS"
+    ],
+    [
+     "privacy:memory",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "privacy:memory",
+     "PERMISSION",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "privacy_profile_no": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy profile on"
+    ],
+    [
+     "out",
+     "  profile_summary.txt: at most 600 characters; about_umer.txt is never sent.\nSAMMI: There is no approved profile summary yet. First write a short summary you are happy to share in profile_summary.txt next to SAMMI.\n\n"
+    ],
+    [
+     "speak",
+     "There is no approved profile summary yet. First write a short summary you are happy to share in profile_summary.txt next to Sammy."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "brain",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy history 10"
+    ],
+    [
+     "out",
+     "SAMMI: Gemini will get at most the last 10 exchange(s) of a conversation.\n\n"
+    ],
+    [
+     "speak",
+     "Gemini will get at most the last 10 exchange(s) of a conversation."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "brain",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy history 2"
+    ],
+    [
+     "out",
+     "SAMMI: Gemini will get at most the last 2 exchange(s) of a conversation.\n\n"
+    ],
+    [
+     "speak",
+     "Gemini will get at most the last 2 exchange(s) of a conversation."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy last"
+    ],
+    [
+     "out",
+     "SAMMI: No chat message was sent to Gemini in this session yet.\n\n"
+    ],
+    [
+     "speak",
+     "No chat message was sent to Gemini in this session yet."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "privacy:history",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "privacy:history",
+     "PERMISSION",
+     "SUCCESS"
+    ],
+    [
+     "privacy:history",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "privacy:history",
+     "PERMISSION",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "privacy_help": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy banana"
+    ],
+    [
+     "out",
+     "SAMMI: Type /privacy to see what can leave this laptop. Change it with /privacy profile on or off, /privacy memory relevant or off, or /privacy history and a number from 0 to 20. /privacy preview and a message shows what that message would carry, without sending anything.\n\n"
+    ],
+    [
+     "speak",
+     "Type /privacy to see what can leave this laptop. Change it with /privacy profile on or off, /privacy memory relevant or off, or /privacy history and a number from 0 to 20. /privacy preview and a message shows what that message would carry, without sending anything."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/privacy preview"
+    ],
+    [
+     "out",
+     "SAMMI: Type /privacy preview and a message. Nothing is sent.\n\n"
+    ],
+    [
+     "speak",
+     "Type /privacy preview and a message. Nothing is sent."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "volume": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/volume"
+    ],
+    [
+     "out",
+     "SAMMI: Volume is at 50%, not muted.\n\n"
+    ],
+    [
+     "speak",
+     "Volume is at 50%, not muted."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "what's the volume"
+    ],
+    [
+     "out",
+     "SAMMI: Volume is at 50%, not muted.\n\n"
+    ],
+    [
+     "speak",
+     "Volume is at 50%, not muted."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/volume 50"
+    ],
+    [
+     "out",
+     "SAMMI: I can only read the volume. Use /volume, 'volume status' or 'what's the volume?'.\n\n"
+    ],
+    [
+     "speak",
+     "I can only read the volume. Use /volume, 'volume status' or 'what's the volume?'."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "read_volume:current",
+     "TRUSTED",
+     "PENDING"
+    ],
+    [
+     "read_volume:current",
+     "TRUSTED",
+     "SUCCESS"
+    ],
+    [
+     "read_volume:current",
+     "TRUSTED",
+     "PENDING"
+    ],
+    [
+     "read_volume:current",
+     "TRUSTED",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "screenshot": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot status"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off. Type /screenshot on to turn them on.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off. Type /screenshot on to turn them on."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "take a screenshot"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off. Type /screenshot on to turn them on.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off. Type /screenshot on to turn them on."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot on"
+    ],
+    [
+     "prompt",
+     "SAMMI: Screenshots capture everything visible on your screen (passwords, messages, pages). They are saved only on this laptop, unencrypted, in Pictures\\SAMMI Screenshots, and are never sent to Gemini. Once on, /screenshot will not ask again until you type /screenshot off. Type YES to turn screenshots on: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, screenshots stay off.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, screenshots stay off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot on"
+    ],
+    [
+     "prompt",
+     "SAMMI: Screenshots capture everything visible on your screen (passwords, messages, pages). They are saved only on this laptop, unencrypted, in Pictures\\SAMMI Screenshots, and are never sent to Gemini. Once on, /screenshot will not ask again until you type /screenshot off. Type YES to turn screenshots on: "
+    ],
+    [
+     "answer",
+     "YES"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are on. Type /screenshot to take one, and /screenshot off to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are on. Type /screenshot to take one, and /screenshot off to stop."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot status"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are on. Type /screenshot off to turn them off.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are on. Type /screenshot off to turn them off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot off"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot status"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off. Type /screenshot on to turn them on.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off. Type /screenshot on to turn them on."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "take_screenshot:screen",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "SUCCESS"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "open_trusted": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "open chrome"
+    ],
+    [
+     "out",
+     "SAMMI: I sent the command to open Chrome.\n\n"
+    ],
+    [
+     "speak",
+     "I sent the command to open Chrome."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "open_app:chrome",
+     "TRUSTED",
+     "PENDING"
+    ],
+    [
+     "open_app:chrome",
+     "TRUSTED",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": [
+    "chrome"
+   ]
+  },
+  "open_unknown": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "open evilapp"
+    ],
+    [
+     "out",
+     "SAMMI: I do not know this kind of action, so I will not run it.\n\n"
+    ],
+    [
+     "speak",
+     "I do not know this kind of action, so I will not run it."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "open_app:evilapp",
+     "UNKNOWN",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "close_no": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I will not do that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I will not do that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "close_yes": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "yes"
+    ],
+    [
+     "out",
+     "SAMMI: Closed Notepad.\n\n"
+    ],
+    [
+     "speak",
+     "Closed Notepad."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "PENDING"
+    ],
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [
+    [
+     101
+    ]
+   ],
+   "ran": []
+  },
+  "close_unclear": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "maybe"
+    ],
+    [
+     "out",
+     "SAMMI: I could not confirm that, so I cancelled the action.\n\n"
+    ],
+    [
+     "speak",
+     "I could not confirm that, so I cancelled the action."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "cancel"
+    ],
+    [
+     "out",
+     "SAMMI: I could not confirm that, so I cancelled the action.\n\n"
+    ],
+    [
+     "speak",
+     "I could not confirm that, so I cancelled the action."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "CANCELLED"
+    ],
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "CANCELLED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "close_ctrl_c": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "<KeyboardInterrupt>"
+    ],
+    [
+     "out",
+     "SAMMI: I could not confirm that, so I cancelled the action.\n\n"
+    ],
+    [
+     "speak",
+     "I could not confirm that, so I cancelled the action."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "hello"
+    ],
+    [
+     "brain",
+     "hello"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "CANCELLED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "close_eof": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "SAMMI: I could not confirm that, so I cancelled the action.\n\n"
+    ],
+    [
+     "speak",
+     "I could not confirm that, so I cancelled the action."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "CANCELLED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "close_mic_yes": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "SAMMI: Closed Notepad.\n\n"
+    ],
+    [
+     "speak",
+     "Closed Notepad."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "PENDING"
+    ],
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [
+    [
+     101
+    ]
+   ],
+   "ran": []
+  },
+  "close_mic_wake_phrase": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "close notepad"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "SAMMI: I could not confirm that, so I cancelled the action.\n\n"
+    ],
+    [
+     "speak",
+     "I could not confirm that, so I cancelled the action."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "CANCELLED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "permissions": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/permissions"
+    ],
+    [
+     "out",
+     "SAMMI: Permission rules: trusted actions run directly; new installed apps ask once and can be remembered; sensitive actions ask every time; denied and unknown actions never run. Type /trusted to list approvals.\n\n"
+    ],
+    [
+     "speak",
+     "Permission rules: trusted actions run directly; new installed apps ask once and can be remembered; sensitive actions ask every time; denied and unknown actions never run. Type /trusted to list approvals."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/trusted"
+    ],
+    [
+     "out",
+     "SAMMI: Developer trusted actions:\n  open_app:brave\n  open_app:calculator\n  open_app:chrome\n  open_app:notepad\n  open_site:github\n  open_site:gmail\n  open_site:google\n  open_site:youtube\n  read_time:now\n  read_volume:current\nYour installed-app approvals:\n  (none)\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/permission-reset"
+    ],
+    [
+     "prompt",
+     "SAMMI: Remove all your saved app approvals? Developer trusted actions stay. Type YES to confirm: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I kept your saved approvals.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I kept your saved approvals."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/permission-reset"
+    ],
+    [
+     "prompt",
+     "SAMMI: Remove all your saved app approvals? Developer trusted actions stay. Type YES to confirm: "
+    ],
+    [
+     "answer",
+     "YES"
+    ],
+    [
+     "out",
+     "SAMMI: You have not approved anything yet.\n\n"
+    ],
+    [
+     "speak",
+     "You have not approved anything yet."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/untrust 1"
+    ],
+    [
+     "out",
+     "SAMMI: There is no approval number 1. I have 0. Type /trusted to see them.\n\n"
+    ],
+    [
+     "speak",
+     "There is no approval number 1. I have 0. Type /trusted to see them."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "permission_reset:all",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "permission_reset:all",
+     "PERMISSION",
+     "FAILED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "folders": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/folders"
+    ],
+    [
+     "out",
+     "SAMMI: No folders are authorized yet. Type /folders add <name> <path> to add one.\n\n"
+    ],
+    [
+     "speak",
+     "No folders are authorized yet. Type /folders add <name> <path> to add one."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/folders add docs C:\\Windows"
+    ],
+    [
+     "out",
+     "SAMMI: I can only use folders inside your own user folder (not the user folder itself).\n\n"
+    ],
+    [
+     "speak",
+     "I can only use folders inside your own user folder (not the user folder itself)."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/folders add"
+    ],
+    [
+     "out",
+     "SAMMI: Use /folders add, then a short name, then the folder path.\n\n"
+    ],
+    [
+     "speak",
+     "Use /folders add, then a short name, then the folder path."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/folders remove docs"
+    ],
+    [
+     "out",
+     "SAMMI: There is no authorized folder with that name. Type /folders to see them.\n\n"
+    ],
+    [
+     "speak",
+     "There is no authorized folder with that name. Type /folders to see them."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "find": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "find files report"
+    ],
+    [
+     "out",
+     "SAMMI: No folders are authorized yet. Type /folders add <name> <path> to add one.\n\n"
+    ],
+    [
+     "speak",
+     "No folders are authorized yet. Type /folders add <name> <path> to add one."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/find budget"
+    ],
+    [
+     "out",
+     "SAMMI: No folders are authorized yet. Type /folders add <name> <path> to add one.\n\n"
+    ],
+    [
+     "speak",
+     "No folders are authorized yet. Type /folders add <name> <path> to add one."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "search files notes in docs"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "find my files please"
+    ],
+    [
+     "out",
+     "SAMMI: To search your authorized folders, type: find files <words>, optionally ending with: in <folder name>.\n\n"
+    ],
+    [
+     "speak",
+     "To search your authorized folders, type: find files <words>, optionally ending with: in <folder name>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "folder_search:all",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "folder_search:all",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "folder_search:docs",
+     "DENIED",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "create": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "create folder alpha in docs"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "create file note.txt in docs"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "make a new thing somewhere"
+    ],
+    [
+     "brain",
+     "make a new thing somewhere"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "create_folder:docs",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "create_file:docs",
+     "DENIED",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "move": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "move docs\\a.txt to docs\\b"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "rename docs\\a.txt to b.txt"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "move it somewhere"
+    ],
+    [
+     "out",
+     "  Examples:\n    rename docs\\Work\\a.txt to b.txt\n    move docs\\Work\\a.txt to desk\\Inbox\n    rename \"docs\\Work\\a to b.txt\" to \"c.txt\"\n\nSAMMI: To rename a file, type rename, the folder name, a backslash and the file, then the word to and the new name. To move a file, type move and the file the same way, then the word to and the folder to move it into. If a name contains the word to, put both parts in double quotes. The examples are on screen. If this wasn't about a file, ask it another way, for example: Help me move the meeting to Friday.\n\n"
+    ],
+    [
+     "speak",
+     "To rename a file, type rename, the folder name, a backslash and the file, then the word to and the new name. To move a file, type move and the file the same way, then the word to and the folder to move it into. If a name contains the word to, put both parts in double quotes. The examples are on screen. If this wasn't about a file, ask it another way, for example: Help me move the meeting to Friday."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "move_file:docs",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "rename_file:docs",
+     "DENIED",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "trash": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "trash docs\\a.txt"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "delete docs\\b.txt"
+    ],
+    [
+     "out",
+     "SAMMI: That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>.\n\n"
+    ],
+    [
+     "speak",
+     "That folder is not authorized. Type /folders to see your folders, or /folders add <name> <path>."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "trash it"
+    ],
+    [
+     "out",
+     "  Example:\n    trash docs\\Work\\old.txt\n  (delete docs\\Work\\old.txt does the same: the file goes to docs\\SAMMI_Trash and is never deleted.)\n  To take a file back out: move docs\\SAMMI_Trash\\old.txt to docs\\Work\n\nSAMMI: To move a file to SAMMI Trash, type trash, the folder name, a backslash and the file. Nothing is ever deleted permanently. The example is on screen. If this wasn't about a file, ask it another way.\n\n"
+    ],
+    [
+     "speak",
+     "To move a file to Sammy Trash, type trash, the folder name, a backslash and the file. Nothing is ever deleted permanently. The example is on screen. If this wasn't about a file, ask it another way."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "trash_file:docs",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "trash_file:docs",
+     "DENIED",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "drafts": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft new ali@example.invalid | Lunch | See you at one"
+    ],
+    [
+     "out",
+     "  Draft 1 (created 2026-01-01 09:00, updated 2026-01-01 09:00)\n    To:      ali@example.invalid\n    Subject: Lunch\n    Body:    See you at one\n\nSAMMI: Draft 1 saved.\n\n"
+    ],
+    [
+     "speak",
+     "Draft 1 saved."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/drafts"
+    ],
+    [
+     "out",
+     "  Your drafts (1 of 50; they stay on this laptop):\n    1. to ali@example.invalid | Lunch | updated 2026-01-01 09:00\n\nSAMMI: You have 1 draft. They are on the screen.\n\n"
+    ],
+    [
+     "speak",
+     "You have 1 draft. They are on the screen."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft show 1"
+    ],
+    [
+     "out",
+     "  Draft 1 (created 2026-01-01 09:00, updated 2026-01-01 09:00)\n    To:      ali@example.invalid\n    Subject: Lunch\n    Body:    See you at one\n\nSAMMI: Draft 1 is on the screen.\n\n"
+    ],
+    [
+     "speak",
+     "Draft 1 is on the screen."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft edit 1 body | See you at two"
+    ],
+    [
+     "out",
+     "  Draft 1 (created 2026-01-01 09:00, updated 2026-01-01 09:00)\n    To:      ali@example.invalid\n    Subject: Lunch\n    Body:    | See you at two\n\nSAMMI: Draft 1 updated.\n\n"
+    ],
+    [
+     "speak",
+     "Draft 1 updated."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft open 1"
+    ],
+    [
+     "out",
+     "SAMMI: Windows opens email links with a web browser (ChromeHTML), not an email app, so I did not hand off the draft: the browser would receive the whole draft. The draft is still saved. To use this, set an email app as the default for email links in Windows Settings yourself.\n\n"
+    ],
+    [
+     "speak",
+     "Windows opens email links with a web browser (ChromeHTML), not an email app, so I did not hand off the draft: the browser would receive the whole draft. The draft is still saved. To use this, set an email app as the default for email links in Windows Settings yourself."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft delete 1"
+    ],
+    [
+     "out",
+     "  To be deleted: draft 1 to ali@example.invalid | Lunch\n\n"
+    ],
+    [
+     "prompt",
+     "SAMMI: Delete draft 1 for good? It cannot be undone. Type yes to delete it, anything else keeps it: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, draft 1 is kept.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, draft 1 is kept."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft delete 1"
+    ],
+    [
+     "out",
+     "  To be deleted: draft 1 to ali@example.invalid | Lunch\n\n"
+    ],
+    [
+     "prompt",
+     "SAMMI: Delete draft 1 for good? It cannot be undone. Type yes to delete it, anything else keeps it: "
+    ],
+    [
+     "answer",
+     "yes"
+    ],
+    [
+     "out",
+     "SAMMI: Draft 1 deleted.\n\n"
+    ],
+    [
+     "speak",
+     "Draft 1 deleted."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/drafts"
+    ],
+    [
+     "out",
+     "SAMMI: You have no saved drafts.\n\n"
+    ],
+    [
+     "speak",
+     "You have no saved drafts."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft help"
+    ],
+    [
+     "out",
+     "  Draft commands (drafts stay on this laptop; SAMMI never sends email):\n    /drafts                                   list your drafts\n    /draft new address | subject | body       save a new draft\n    /draft show N                             show draft N\n    /draft edit N to address                  change the address\n    /draft edit N subject text                change the subject\n    /draft edit N body text                   change the body\n    /draft delete N                           delete draft N (asks first)\n    /draft open N                             open draft N in your email app (asks first; you press Send there)\n  The address ends at the first | and the subject at the second |. The body may contain anything.\n\nSAMMI: The draft commands are on the screen.\n\n"
+    ],
+    [
+     "speak",
+     "The draft commands are on the screen."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/draft nonsense"
+    ],
+    [
+     "out",
+     "  Draft commands (drafts stay on this laptop; SAMMI never sends email):\n    /drafts                                   list your drafts\n    /draft new address | subject | body       save a new draft\n    /draft show N                             show draft N\n    /draft edit N to address                  change the address\n    /draft edit N subject text                change the subject\n    /draft edit N body text                   change the body\n    /draft delete N                           delete draft N (asks first)\n    /draft open N                             open draft N in your email app (asks first; you press Send there)\n  The address ends at the first | and the subject at the second |. The body may contain anything.\n\nSAMMI: I did not understand that draft command, so I did nothing. Type /draft to see the commands.\n\n"
+    ],
+    [
+     "speak",
+     "I did not understand that draft command, so I did nothing. Type /draft to see the commands."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "mail_handoff:draft",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "draft_delete:draft",
+     "SENSITIVE",
+     "DENIED"
+    ],
+    [
+     "draft_delete:draft",
+     "SENSITIVE",
+     "PENDING"
+    ],
+    [
+     "draft_delete:draft",
+     "SENSITIVE",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "mic_chat": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): what is the capital of france\n\n"
+    ],
+    [
+     "brain",
+     "what is the capital of france"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "mic_memories": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember note one"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /memories\n\nSAMMI: I remember 1 thing(s):\n  1. note one   (2026-01-01)\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "mic_forget_guard": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/remember note one"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I'll remember that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I'll remember that."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /forget 1\n\n"
+    ],
+    [
+     "prompt",
+     "SAMMI: Forget note 1 (see /memories)? You said this by voice, so type YES to confirm: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, nothing was changed.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, nothing was changed."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /forget 1\n\n"
+    ],
+    [
+     "prompt",
+     "SAMMI: Forget note 1 (see /memories)? You said this by voice, so type YES to confirm: "
+    ],
+    [
+     "answer",
+     "YES"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I forgot that note.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I forgot that note."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "mic_refusals": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /privacy memory relevant\n\nSAMMI: Privacy settings can only be changed by typing /privacy.\n\n"
+    ],
+    [
+     "speak",
+     "Privacy settings can only be changed by typing /privacy."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): trash docs\\a.txt\n\nSAMMI: I can't do file commands by voice, because speech recognition can mishear a file or folder name. Please type the command instead.\n\n"
+    ],
+    [
+     "speak",
+     "I can't do file commands by voice, because speech recognition can mishear a file or folder name. Please type the command instead."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): create folder x in docs\n\nSAMMI: I can't do file commands by voice, because speech recognition can mishear a file or folder name. Please type the command instead.\n\n"
+    ],
+    [
+     "speak",
+     "I can't do file commands by voice, because speech recognition can mishear a file or folder name. Please type the command instead."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /draft new a@b.c | s | b\n\nSAMMI: For your privacy, drafts can only be created, shown, changed, opened or deleted by typing. By voice I can only list their numbers: say slash drafts.\n\n"
+    ],
+    [
+     "speak",
+     "For your privacy, drafts can only be created, shown, changed, opened or deleted by typing. By voice I can only list their numbers: say slash drafts."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "mic_empty_error_again": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "SAMMI: I did not hear anything. Try /mic again.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "[mic] Local speech recognition (Vosk) is not available, so nothing was recorded or sent. Please type instead.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /mic\n\nSAMMI: To record again, type /mic.\n\n"
+    ],
+    [
+     "speak",
+     "To record again, type /mic."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "mic_drafts_voice": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /drafts\n\nSAMMI: You have no saved drafts.\n\n"
+    ],
+    [
+     "speak",
+     "You have no saved drafts."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "wake_basic": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake status"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is off.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake on"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is on. Say 'Hey SAMMI', then your command. Press any key to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is on. Say 'Hey Sammy', then your command. Press any key to stop."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode stopped because a key was pressed. Type /wake on to listen again.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode stopped because a key was pressed. Type /wake on to listen again."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake status"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is off.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake banana"
+    ],
+    [
+     "out",
+     "SAMMI: Use /wake on to start listening for 'Hey SAMMI', /wake off to stop, or /wake status.\n\n"
+    ],
+    [
+     "speak",
+     "Use /wake on to start listening for 'Hey Sammy', /wake off to stop, or /wake status."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "wake_command": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake on"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is on. Say 'Hey SAMMI', then your command. Press any key to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is on. Say 'Hey Sammy', then your command. Press any key to stop."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "Umer (voice after 'Hey SAMMI', turned into text on this laptop): tell me a joke\n\n"
+    ],
+    [
+     "brain",
+     "tell me a joke"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: I heard 'Hey SAMMI' but no command. Still listening.\n\n"
+    ],
+    [
+     "speak",
+     "I heard 'Hey Sammy' but no command. Still listening."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: I could not turn the command into text on this laptop. Nothing was sent. Still listening.\n\n"
+    ],
+    [
+     "speak",
+     "I could not turn the command into text on this laptop. Nothing was sent. Still listening."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode stopped after 30 minutes without 'Hey SAMMI'.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode stopped after 30 minutes without 'Hey Sammy'."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "wake_restrictions": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake on"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is on. Say 'Hey SAMMI', then your command. Press any key to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is on. Say 'Hey Sammy', then your command. Press any key to stop."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "Umer (voice after 'Hey SAMMI', turned into text on this laptop): /privacy memory relevant\n\nSAMMI: Privacy settings can only be changed by typing /privacy.\n\n"
+    ],
+    [
+     "speak",
+     "Privacy settings can only be changed by typing /privacy."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: To quit SAMMI, press any key to stop listening, then type exit.\n\n"
+    ],
+    [
+     "speak",
+     "To quit Sammy, press any key to stop listening, then type exit."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "Umer (voice after 'Hey SAMMI', turned into text on this laptop): /mic\n\nSAMMI: To record again, type /mic.\n\n"
+    ],
+    [
+     "speak",
+     "To record again, type /mic."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "Umer (voice after 'Hey SAMMI', turned into text on this laptop): /wake on\n\nSAMMI: Wake mode can only be switched on by typing /wake on.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode can only be switched on by typing /wake on."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "Umer (voice after 'Hey SAMMI', turned into text on this laptop): go to sleep\n\nSAMMI: Wake mode is off.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "wake_error": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake on"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is on. Say 'Hey SAMMI', then your command. Press any key to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is on. Say 'Hey Sammy', then your command. Press any key to stop."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: I could not use the microphone, so wake mode is off. Check Windows Settings > Privacy & security > Microphone, and that a mic is selected.\n\n"
+    ],
+    [
+     "speak",
+     "I could not use the microphone, so wake mode is off. Check Windows Settings > Privacy & security > Microphone, and that a mic is selected."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake off"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is off.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "wake_sensitive": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/wake on"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode is on. Say 'Hey SAMMI', then your command. Press any key to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode is on. Say 'Hey Sammy', then your command. Press any key to stop."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "Umer (voice after 'Hey SAMMI', turned into text on this laptop): close notepad\n\n"
+    ],
+    [
+     "prompt",
+     "SAMMI: Confirm sensitive action: close Notepad (1 window)? (yes/no, /mic for voice, cancel): "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Okay, I will not do that.\n\n"
+    ],
+    [
+     "speak",
+     "Okay, I will not do that."
+    ],
+    [
+     "wake_listen"
+    ],
+    [
+     "out",
+     "SAMMI: Wake mode stopped because a key was pressed. Type /wake on to listen again.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode stopped because a key was pressed. Type /wake on to listen again."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "app_close:notepad",
+     "SENSITIVE",
+     "DENIED"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "wake_spoken_on_refused": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/mic"
+    ],
+    [
+     "out",
+     "Umer (voice, turned into text on this laptop): /wake on\n\nSAMMI: Wake mode can only be switched on by typing /wake on.\n\n"
+    ],
+    [
+     "speak",
+     "Wake mode can only be switched on by typing /wake on."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "urdu_speech": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "hello"
+    ],
+    [
+     "brain",
+     "hello"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speech_text",
+     "Brain answer."
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "exit_quit": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "quit"
+    ],
+    [
+     "out",
+     "SAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "exit_ctrl_c": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<KeyboardInterrupt>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "exit_eof": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  },
+  "bom_and_blank": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     ""
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "   "
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "﻿/drafts"
+    ],
+    [
+     "out",
+     "SAMMI: You have no saved drafts.\n\n"
+    ],
+    [
+     "speak",
+     "You have no saved drafts."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "​hello"
+    ],
+    [
+     "brain",
+     "hello"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [],
+   "launches": [],
+   "closed": [],
+   "ran": []
+  }
+ }
+}

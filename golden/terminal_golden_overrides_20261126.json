@@ -1,0 +1,188 @@
+{
+ "version": 1,
+ "sessions": {
+  "screenshot": {
+   "events": [
+    [
+     "out",
+     "SAMMI online (text + voice). Type 'exit' to quit, '/voice' to turn voice on/off, '/mic' to talk, '/remember' to save a note, '/privacy' to see what can leave this laptop.\n\n"
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot status"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off. Type /screenshot on to turn them on.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off. Type /screenshot on to turn them on."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "take a screenshot"
+    ],
+    [
+     "prompt",
+     "SAMMI: Turn screenshots on? A screenshot captures everything visible on your screen (passwords, messages, pages). It is saved only on this laptop, unencrypted, in Pictures\\SAMMI Screenshots, and is never sent to Gemini. Screenshots then stay on until you type /screenshot off. (yes/no): "
+    ],
+    [
+     "answer",
+     "/screenshot on"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off, so I did not take one.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off, so I did not take one."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "no"
+    ],
+    [
+     "brain",
+     "no"
+    ],
+    [
+     "out",
+     "SAMMI: Brain answer.\n\n"
+    ],
+    [
+     "speak",
+     "Brain answer."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot on"
+    ],
+    [
+     "prompt",
+     "SAMMI: Turn screenshots on? A screenshot captures everything visible on your screen (passwords, messages, pages). It is saved only on this laptop, unencrypted, in Pictures\\SAMMI Screenshots, and is never sent to Gemini. Screenshots then stay on until you type /screenshot off. (yes/no): "
+    ],
+    [
+     "answer",
+     "YES"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are on. Type /screenshot to take one, and /screenshot off to stop.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are on. Type /screenshot to take one, and /screenshot off to stop."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot status"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are on. Type /screenshot off to turn them off.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are on. Type /screenshot off to turn them off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot off"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "/screenshot status"
+    ],
+    [
+     "out",
+     "SAMMI: Screenshots are off. Type /screenshot on to turn them on.\n\n"
+    ],
+    [
+     "speak",
+     "Screenshots are off. Type /screenshot on to turn them on."
+    ],
+    [
+     "prompt",
+     "Umer: "
+    ],
+    [
+     "answer",
+     "<EOF>"
+    ],
+    [
+     "out",
+     "\nSAMMI: See you later, bro.\n"
+    ]
+   ],
+   "audit": [
+    [
+     "take_screenshot:screen",
+     "DENIED",
+     "DENIED"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "SUCCESS"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "PENDING"
+    ],
+    [
+     "take_screenshot:screen",
+     "PERMISSION",
+     "SUCCESS"
+    ]
+   ],
+   "launches": [],
+   "closed": [],
+   "ran": [],
+   "reason": "one-click screenshot switch-on (2026-11-26)"
+  }
+ }
+}

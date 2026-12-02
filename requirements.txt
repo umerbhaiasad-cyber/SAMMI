@@ -1,0 +1,15 @@
+google-genai
+python-dotenv
+edge-tts>=7.0
+sounddevice
+# local speech (no cloud): /mic, sensitive voice confirmation and the M8 command after "Hey SAMMI"
+vosk==0.3.45
+# M8 local wake word "Hey SAMMI" (keyword spotting; model in Downloads\SAMMI_KWS, see PROGRESS.md "M8")
+sherpa-onnx==2.0.1
+# M11 desktop app (python sammi_gui.py): Qt Quick window, tray, single instance. Only the Essentials wheel is needed.
+PySide6-Essentials==6.11.3
+# 2026-11-26 Gmail sending (gmail_send.py): Google's official sign-in package (google-auth + requests come with google-genai)
+google-auth-oauthlib==1.5.0
+# 2026-11-26 laptop voice "Jenny" (local_tts.py): NOT installed here. It runs in a SEPARATE venv,
+#   Downloads\SAMMI_TTS\venv  with  sherpa-onnx==1.13.8  (the last version that still reads English text aloud),
+#   plus the model Downloads\SAMMI_TTS\dl_vits-piper-en_GB-jenny_dioco-medium (SHA-256 pinned in local_tts.py).
